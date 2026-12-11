@@ -1,5 +1,5 @@
 # Vridhi AI Frontend
-
+LINK:- https://vridhiai-dyj2nqik.manus.space/
 Frontend dashboard for **Vridhi AI**, an explainable credit-risk analytics platform for Indian MSMEs (HackConquest 2026, Problem Statement 12).
 
 ## Tech Stack
